@@ -26,3 +26,16 @@ Nie publikuj:
 
 ```bash
 git checkout -b feature/nazwa-zmiany
+```
+
+## Translations
+
+The integration's texts (configuration, options and entity names) live in `custom_components/husty/translations/`, one file per language. Home Assistant uses the file that matches its system language and falls back to `en.json`.
+
+To add a language:
+
+1. Copy `translations/en.json` to a file named after the language code, for example `translations/de.json`.
+2. Translate the values. Do not change the keys.
+3. Restart Home Assistant and check the entity names.
+
+A new entity needs a `translation_key` in its description and a name in the `entity` section of `strings.json` and of every file in `translations/`. `strings.json` must stay identical to `translations/en.json`.

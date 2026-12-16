@@ -45,7 +45,7 @@ BINARY_SENSORS = (
 
     HustyBinarySensorDescription(
         key="connection",
-        name="Połączenie",
+        translation_key="connection",
         icon="mdi:cloud-check",
         device_class=(
             BinarySensorDeviceClass.CONNECTIVITY
@@ -59,7 +59,7 @@ BINARY_SENSORS = (
 
     HustyBinarySensorDescription(
         key="regeneration",
-        name="Regeneracja",
+        translation_key="regeneration",
         icon="mdi:autorenew",
         device_class=(
             BinarySensorDeviceClass.RUNNING
@@ -73,7 +73,7 @@ BINARY_SENSORS = (
 
     HustyBinarySensorDescription(
         key="leak_protection",
-        name="Ochrona przed wyciekiem",
+        translation_key="leak_protection",
         icon="mdi:water-lock",
         path=(
             "core",
@@ -91,7 +91,7 @@ BINARY_SENSORS = (
 
     HustyBinarySensorDescription(
         key="flood_detected",
-        name="Wykrycie zalania",
+        translation_key="flood_detected",
         icon="mdi:water-alert",
         device_class=(
             BinarySensorDeviceClass.MOISTURE
@@ -106,7 +106,7 @@ BINARY_SENSORS = (
 
     HustyBinarySensorDescription(
         key="leak_connection",
-        name="Połączenie Leak Protect",
+        translation_key="leak_connection",
         icon="mdi:cloud-check",
         device_class=(
             BinarySensorDeviceClass.CONNECTIVITY

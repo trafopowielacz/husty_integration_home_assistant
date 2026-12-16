@@ -16,6 +16,7 @@ from homeassistant.const import (
     PERCENTAGE,
     UnitOfMass,
     UnitOfTemperature,
+    UnitOfTime,
     UnitOfVolume,
     UnitOfVolumeFlowRate,
 )
@@ -66,7 +67,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="salt",
-        name="Sól",
+        translation_key="salt",
         icon="mdi:shaker",
         path=(
             "core",
@@ -80,7 +81,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="water_remaining",
-        name="Pozostała woda",
+        translation_key="water_remaining",
         icon="mdi:water",
         path=(
             "core",
@@ -94,7 +95,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="water_remaining_percent",
-        name="Pozostała woda procent",
+        translation_key="water_remaining_percent",
         icon="mdi:water-percent",
         path=(
             "core",
@@ -106,7 +107,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="water_flow",
-        name="Przepływ wody",
+        translation_key="water_flow",
         icon="mdi:water-pump",
         path=(
             "core",
@@ -121,7 +122,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="water_today",
-        name="Zużycie wody dzisiaj",
+        translation_key="water_today",
         icon="mdi:water-check",
         path=(
             "core",
@@ -138,7 +139,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="water_yesterday",
-        name="Zużycie wody wczoraj",
+        translation_key="water_yesterday",
         icon="mdi:water-minus",
         path=(
             "core",
@@ -155,7 +156,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="water_week",
-        name="Zużycie wody tydzień",
+        translation_key="water_week",
         icon="mdi:calendar-week",
         path=(
             "core",
@@ -170,10 +171,11 @@ SENSORS = (
         state_class=SensorStateClass.TOTAL_INCREASING,
     ),
 
+    # The API's "month" total is the year to date and "year" the total since installation.
     HustySensorEntityDescription(
         key="water_month",
-        name="Zużycie wody miesiąc",
-        icon="mdi:calendar-month",
+        translation_key="water_month",
+        icon="mdi:calendar",
         path=(
             "core",
             "consumption",
@@ -189,8 +191,8 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="water_year",
-        name="Zużycie wody rok",
-        icon="mdi:calendar",
+        translation_key="water_year",
+        icon="mdi:counter",
         path=(
             "core",
             "consumption",
@@ -206,18 +208,18 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="days_to_regeneration",
-        name="Dni do regeneracji",
+        translation_key="days_to_regeneration",
         icon="mdi:calendar-refresh",
         path=(
             "core",
             "remainingDaysToNextRegeneration",
         ),
-        native_unit_of_measurement="dni",
+        native_unit_of_measurement=UnitOfTime.DAYS,
     ),
 
     HustySensorEntityDescription(
         key="salt_regenerations",
-        name="Pozostałe regeneracje z soli",
+        translation_key="salt_regenerations",
         icon="mdi:counter",
         path=(
             "core",
@@ -227,7 +229,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="last_update",
-        name="Ostatnie połączenie",
+        translation_key="last_update",
         icon="mdi:cloud-clock",
         path=(
             "metadata",
@@ -244,7 +246,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="leak_temperature",
-        name="Temperatura",
+        translation_key="leak_temperature",
         icon="mdi:thermometer",
         path=(
             "core",
@@ -258,7 +260,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="leak_humidity",
-        name="Wilgotność",
+        translation_key="leak_humidity",
         icon="mdi:water-percent",
         path=(
             "core",
@@ -270,7 +272,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="leak_battery",
-        name="Bateria",
+        translation_key="leak_battery",
         icon="mdi:battery",
         path=(
             "core",
@@ -283,7 +285,7 @@ SENSORS = (
 
     HustySensorEntityDescription(
         key="leak_last_update",
-        name="Ostatnia aktualizacja",
+        translation_key="leak_last_update",
         icon="mdi:clock",
         path=(
             "metadata",

@@ -4,6 +4,15 @@ Wszystkie istotne zmiany w integracji Husty będą dokumentowane w tym pliku.
 
 ## [Unreleased]
 
+### Changed
+
+- Entity names come from the translation files, so they follow the Home Assistant language. English and Polish are included.
+- The days-to-regeneration sensor uses Home Assistant's standard day unit (`d`) instead of "dni".
+
+### Fixed
+
+- The month and year water sensors ("Zużycie wody miesiąc", "Zużycie wody rok") are renamed "Water usage this year" and "Water usage since installation" (Polish "Zużycie wody rok", "Zużycie wody od instalacji"), matching the totals they show. Entity IDs and history are unchanged.
+
 ### Planowane
 
 - Sterowanie zaworem odcinającym, jeśli zostanie udostępnione przez API.

@@ -44,5 +44,74 @@
         }
       }
     }
+  },
+  "entity": {
+    "sensor": {
+      "salt": {
+        "name": "Sól"
+      },
+      "water_remaining": {
+        "name": "Pozostała woda"
+      },
+      "water_remaining_percent": {
+        "name": "Pozostała woda procent"
+      },
+      "water_flow": {
+        "name": "Przepływ wody"
+      },
+      "water_today": {
+        "name": "Zużycie wody dzisiaj"
+      },
+      "water_yesterday": {
+        "name": "Zużycie wody wczoraj"
+      },
+      "water_week": {
+        "name": "Zużycie wody tydzień"
+      },
+      "water_month": {
+        "name": "Zużycie wody rok"
+      },
+      "water_year": {
+        "name": "Zużycie wody od instalacji"
+      },
+      "days_to_regeneration": {
+        "name": "Dni do regeneracji"
+      },
+      "salt_regenerations": {
+        "name": "Pozostałe regeneracje z soli"
+      },
+      "last_update": {
+        "name": "Ostatnie połączenie"
+      },
+      "leak_temperature": {
+        "name": "Temperatura"
+      },
+      "leak_humidity": {
+        "name": "Wilgotność"
+      },
+      "leak_battery": {
+        "name": "Bateria"
+      },
+      "leak_last_update": {
+        "name": "Ostatnia aktualizacja"
+      }
+    },
+    "binary_sensor": {
+      "connection": {
+        "name": "Połączenie"
+      },
+      "regeneration": {
+        "name": "Regeneracja"
+      },
+      "leak_protection": {
+        "name": "Ochrona przed wyciekiem"
+      },
+      "flood_detected": {
+        "name": "Wykrycie zalania"
+      },
+      "leak_connection": {
+        "name": "Połączenie Leak Protect"
+      }
+    }
   }
 }
