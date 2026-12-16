@@ -4,10 +4,10 @@ Wszystkie istotne zmiany w integracji Husty będą dokumentowane w tym pliku.
 
 ## [Unreleased]
 
-### Zmieniono
+### Changed
 
-- Nazwy encji pochodzą z plików tłumaczeń, więc wyświetlają się w języku ustawionym w Home Assistant. Dostępne języki: polski i angielski.
-- Czujnik „Dni do regeneracji” używa standardowej jednostki dni Home Assistant (`d`) zamiast „dni”.
+- Entity names come from the translation files, so they follow the Home Assistant language. English and Polish are included.
+- The days-to-regeneration sensor uses Home Assistant's standard day unit (`d`) instead of "dni".
 
 ### Planowane
 
