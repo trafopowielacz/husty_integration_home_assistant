@@ -44,5 +44,74 @@
         }
       }
     }
+  },
+  "entity": {
+    "sensor": {
+      "salt": {
+        "name": "Salt"
+      },
+      "water_remaining": {
+        "name": "Remaining water"
+      },
+      "water_remaining_percent": {
+        "name": "Remaining water percent"
+      },
+      "water_flow": {
+        "name": "Water flow"
+      },
+      "water_today": {
+        "name": "Water usage today"
+      },
+      "water_yesterday": {
+        "name": "Water usage yesterday"
+      },
+      "water_week": {
+        "name": "Water usage this week"
+      },
+      "water_month": {
+        "name": "Water usage this month"
+      },
+      "water_year": {
+        "name": "Water usage this year"
+      },
+      "days_to_regeneration": {
+        "name": "Days to regeneration"
+      },
+      "salt_regenerations": {
+        "name": "Regenerations left on salt"
+      },
+      "last_update": {
+        "name": "Last connection"
+      },
+      "leak_temperature": {
+        "name": "Temperature"
+      },
+      "leak_humidity": {
+        "name": "Humidity"
+      },
+      "leak_battery": {
+        "name": "Battery"
+      },
+      "leak_last_update": {
+        "name": "Last update"
+      }
+    },
+    "binary_sensor": {
+      "connection": {
+        "name": "Connection"
+      },
+      "regeneration": {
+        "name": "Regeneration"
+      },
+      "leak_protection": {
+        "name": "Leak protection"
+      },
+      "flood_detected": {
+        "name": "Water leak"
+      },
+      "leak_connection": {
+        "name": "Connection"
+      }
+    }
   }
 }

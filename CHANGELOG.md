@@ -4,6 +4,11 @@ Wszystkie istotne zmiany w integracji Husty będą dokumentowane w tym pliku.
 
 ## [Unreleased]
 
+### Zmieniono
+
+- Nazwy encji pochodzą z plików tłumaczeń, więc wyświetlają się w języku ustawionym w Home Assistant. Dostępne języki: polski i angielski.
+- Czujnik „Dni do regeneracji” używa standardowej jednostki dni Home Assistant (`d`) zamiast „dni”.
+
 ### Planowane
 
 - Sterowanie zaworem odcinającym, jeśli zostanie udostępnione przez API.
