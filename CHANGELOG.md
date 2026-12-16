@@ -11,7 +11,7 @@ Wszystkie istotne zmiany w integracji Husty będą dokumentowane w tym pliku.
 
 ### Fixed
 
-- The "this month" and "this year" water sensors are renamed "Water usage this year" and "Water usage since installation", matching the totals they show. Entity IDs and history are unchanged.
+- The month and year water sensors ("Zużycie wody miesiąc", "Zużycie wody rok") are renamed "Water usage this year" and "Water usage since installation" (Polish "Zużycie wody rok", "Zużycie wody od instalacji"), matching the totals they show. Entity IDs and history are unchanged.
 
 ### Planowane
 
