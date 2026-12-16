@@ -69,10 +69,10 @@
         "name": "Water usage this week"
       },
       "water_month": {
-        "name": "Water usage this month"
+        "name": "Water usage this year"
       },
       "water_year": {
-        "name": "Water usage this year"
+        "name": "Water usage since installation"
       },
       "days_to_regeneration": {
         "name": "Days to regeneration"

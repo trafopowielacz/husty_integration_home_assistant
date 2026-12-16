@@ -171,10 +171,11 @@ SENSORS = (
         state_class=SensorStateClass.TOTAL_INCREASING,
     ),
 
+    # The API's "month" total is the year to date and "year" the total since installation.
     HustySensorEntityDescription(
         key="water_month",
         translation_key="water_month",
-        icon="mdi:calendar-month",
+        icon="mdi:calendar",
         path=(
             "core",
             "consumption",
@@ -191,7 +192,7 @@ SENSORS = (
     HustySensorEntityDescription(
         key="water_year",
         translation_key="water_year",
-        icon="mdi:calendar",
+        icon="mdi:counter",
         path=(
             "core",
             "consumption",

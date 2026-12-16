@@ -69,10 +69,10 @@
         "name": "Zużycie wody tydzień"
       },
       "water_month": {
-        "name": "Zużycie wody miesiąc"
+        "name": "Zużycie wody rok"
       },
       "water_year": {
-        "name": "Zużycie wody rok"
+        "name": "Zużycie wody od instalacji"
       },
       "days_to_regeneration": {
         "name": "Dni do regeneracji"
